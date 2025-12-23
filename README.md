@@ -20,6 +20,7 @@
 3.  **游戏准备**：确保你的摄像头已连接并工作正常。
 
 ## 📁 项目结构
+```
 kiss_shark_littlegame/
 ├── main.py                 # 游戏主入口，管理游戏状态和主循环
 ├── config.py               # 游戏配置文件（窗口大小、颜色、规则等）
@@ -38,3 +39,4 @@ kiss_shark_littlegame/
         ├── background.wav  # 背景音乐
         ├── kiss.mp3        # 亲吻成功音效
         └── click.mp3       # 按钮点击音效
+```
